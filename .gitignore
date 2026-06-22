@@ -1,0 +1,19 @@
+# Exclude dependencies
+node_modules/
+
+# Exclude build outputs
+dist/
+.next/
+out/
+build/
+
+# Exclude environment secret files
+.env
+.env.local
+.env.production
+.env.development
+
+# Logs and misc
+*.log
+.DS_Store
+.vercel
